@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi, I'm Abhiman Panwar</h1>
-<h3 align="center">Full Stack Developer building web, mobile, 3D, and systems projects.</h3>
+<h3 align="center">Frontend developer who builds and ships open-source developer tools.</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kroszborg&label=Profile%20views&color=0e75b6&style=flat" alt="kroszborg" /> </p>
 
 <p align="center">
@@ -15,17 +15,19 @@
 
 ## About Me
 
-I'm a Full Stack Developer currently pursuing B.Tech in Information Technology at Manipal University Jaipur.
+Frontend developer, final-year B.Tech (IT) at Manipal University Jaipur. I build dashboards at work and open-source tools on my own time.
 
-Over the past 2 years, I've worked across startups, internships, freelance projects, and SaaS products, building scalable frontend systems, AI-powered tools, React Native mobile apps, Electron desktop apps, and interactive web experiences.
+Recent stuff:
 
-I build production-ready applications with React, Next.js, TypeScript, Node.js, and Supabase. Recent work ranges from encrypted P2P file transfer, a from-scratch QR library, and a lossless YouTube downloader CLI on npm to terminal tooling in Go and mobile apps shipped to Google Play. I especially enjoy 3D web experiences with Three.js and React Three Fiber.
+- **[Bridge](https://github.com/Kroszborg/bridge)**: an open-source SMS API that sends through Android phones you already own
+- **[Metamorpher](https://github.com/Kroszborg/metamorpher)**: 109 file tools that run in the browser, so nothing is uploaded
+- **[Rune](https://github.com/Kroszborg/rune)**: a QR code library written from scratch to the ISO spec
+- **[KroszTube](https://krosztube.kroszborg.co)**: a lossless YouTube downloader CLI on npm
 
-- Currently working on developer tools, libraries, and interactive web experiences
-- Learning systems programming, advanced frontend architecture, and scalable product engineering
-- Open to collaborating on AI, SaaS, open-source, and modern web projects
-- Ask me about React, Next.js, TypeScript, Three.js, Go, and product development
-- Reach me at: **abhimanpanwar6@gmail.com**
+I work mostly in TypeScript, React and Next.js, and in Go when the job is a server or a terminal tool.
+
+- Open to freelance work
+- Reach me at **abhimanpanwar6@gmail.com**
 
 ---
 
@@ -40,6 +42,7 @@ I build production-ready applications with React, Next.js, TypeScript, Node.js, 
 
 ## Experience
 
+- **Frontend Developer Intern** · Remote (Jul 2026 - Present)
 - **Bytehint** · MERN Stack Intern, Remote (Nov 2025 - Feb 2026)
 - **CodeHelp** · Full Stack Developer Intern, Remote (Aug 2025 - Nov 2025)
 - **Astraea Solutions** · Product Tech Intern (Jun 2025 - Aug 2025)
@@ -51,6 +54,22 @@ Built SaaS dashboards, eCommerce systems, Electron desktop apps, React Native mo
 ---
 
 ## Featured Projects
+
+### Bridge - Open-Source SMS and Phone Verification
+https://bridge.kroszborg.co · [source](https://github.com/Kroszborg/bridge)
+
+SMS API that sends through Android phones you already own, or through MSG91, Twilio, Vonage and Plivo, behind one API. Delivery timelines, signed webhooks, OTP verification with failover, and a dashboard. Hosted or self-hosted with one binary and one Postgres database.
+`Go` `PostgreSQL` `River` `Next.js` `Kotlin` `Jetpack Compose`
+
+---
+
+### Metamorpher - 109 File Tools That Run in Your Browser
+https://metamorpher.kroszborg.co · [source](https://github.com/Kroszborg/metamorpher)
+
+Open-source toolkit for PDFs, images, audio, video and documents. Every tool runs in the browser on WebAssembly engines, so files are never uploaded. Works offline as an installable app.
+`Next.js` `TypeScript` `WebAssembly` `MuPDF` `WebCodecs` `FFmpeg.wasm`
+
+---
 
 ### Rune - Customizable QR Code Library
 https://rune.kroszborg.co
@@ -84,7 +103,7 @@ CLI and typed Node.js library that downloads YouTube videos in any quality witho
 
 ---
 
-More projects (MetaMorpher, GearOne, LocalGov, LaunchKit) at [kroszborg.co/projects](https://www.kroszborg.co/projects)
+More projects (GearOne, ZAxis, LocalGov, LaunchKit) at [kroszborg.co/projects](https://www.kroszborg.co/projects)
 
 ---
 
